@@ -42,10 +42,10 @@ The published website was tested in Safari and Google Chrome and on a mobile pho
 - Best Practices: 96
 - SEO: 100
 
-Usability testing was completed with two participants from different academic backgrounds. Two observations and one recommended improvement are documented in the usability report.
+Usability testing was completed with two participants from different academic backgrounds. Based on the feedback, the Projects section was improved so each card now states a clear project goal and result in addition to its technologies and description.
 
 ## Wireframes and Reports
 - `wireframes/low_fidelity.jpg` — low-fidelity homepage wireframe
 - `wireframes/high_fidelity.jpg` — high-fidelity homepage mockup
 - `documentation/performance_report.pdf` — Lighthouse, browser, mobile, and performance testing report
-- `documentation/usability_testing.pdf` — usability testing observations and recommended improvement
+- `documentation/usability_testing.pdf` — usability testing observations and implemented improvement

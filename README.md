@@ -33,21 +33,19 @@ The website introduces my background and interests, presents technical skills, d
 https://github.com/Jimena-M3/Jimena-M3.github.io
 
 ## Published Website URL
-https://Jimena-M3.github.io/
+https://jimena-m3.github.io/
 
 ## Testing and Documentation
-Final documentation will include:
-- Lighthouse performance/accessibility/best-practices/SEO results
-- Browser testing in two browsers
-- One identified performance issue and optimization
-- One-person usability test with two observations and one improvement
-- Low-fidelity and high-fidelity homepage wireframes
+The published website was tested in Safari and Google Chrome and on a mobile phone. Lighthouse testing in Chrome produced these results:
+- Performance: 100
+- Accessibility: 100
+- Best Practices: 96
+- SEO: 100
+
+Usability testing was completed with two participants from different academic backgrounds. Two observations and one recommended improvement are documented in the usability report.
 
 ## Wireframes and Reports
-
-- `wireframes/low_fidelity.jpg` - low-fidelity homepage wireframe
-- `wireframes/high_fidelity.jpg` - high-fidelity homepage mockup
-- `documentation/performance_report.pdf` - performance/Lighthouse and browser-test report
-- `documentation/usability_testing.pdf` - one-person usability test report
-
-The report PDFs are prepared as templates and must be completed with real test results before the final Canvas submission.
+- `wireframes/low_fidelity.jpg` — low-fidelity homepage wireframe
+- `wireframes/high_fidelity.jpg` — high-fidelity homepage mockup
+- `documentation/performance_report.pdf` — Lighthouse, browser, mobile, and performance testing report
+- `documentation/usability_testing.pdf` — usability testing observations and recommended improvement

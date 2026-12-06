@@ -13,6 +13,8 @@ const projects = [
     {
         title: "Accessible & Interactive Website",
         description: "A responsive website project using semantic HTML, accessible media, form validation, JavaScript events, and DOM feedback.",
+        goal: "Build an accessible interactive site that works across screen sizes and provides clear form feedback.",
+        result: "Demonstrated semantic structure, accessible interaction, responsive design, and client-side validation.",
         image: "images/project1.jpg",
         alt: "Project preview for an accessible and interactive website assignment",
         tags: ["HTML5", "CSS3", "JavaScript", "Accessibility"]
@@ -20,6 +22,8 @@ const projects = [
     {
         title: "UI/UX Responsive Website Redesign",
         description: "A mobile-friendly redesign focused on navigation, visual hierarchy, responsive layout, dark mode, and accessible interaction.",
+        goal: "Improve a website's usability and visual hierarchy while keeping navigation clear on mobile and desktop.",
+        result: "Applied responsive UI/UX decisions, accessible navigation, and a consistent light/dark interface.",
         image: "images/project2.jpg",
         alt: "Project preview for a responsive UI and UX website redesign",
         tags: ["UI/UX", "Responsive Design", "Accessibility"]
@@ -27,6 +31,8 @@ const projects = [
     {
         title: "Web Performance & SEO Optimization",
         description: "A performance-focused project using responsive images, lazy loading, semantic HTML, SEO metadata, and browser testing.",
+        goal: "Reduce unnecessary page weight and strengthen discoverability without sacrificing usability.",
+        result: "Used optimized JPG images, lazy loading, semantic markup, SEO metadata, and browser testing techniques.",
         image: "images/project3.jpg",
         alt: "Project preview for a web performance and SEO optimization lab",
         tags: ["Performance", "SEO", "DevTools"]
@@ -63,6 +69,12 @@ function renderProjects(projectList) {
         const description = document.createElement("p");
         description.textContent = project.description;
 
+        const goal = document.createElement("p");
+        goal.innerHTML = "<strong>Goal:</strong> " + project.goal;
+
+        const result = document.createElement("p");
+        result.innerHTML = "<strong>Result:</strong> " + project.result;
+
         const tagList = document.createElement("div");
         tagList.className = "project-tags";
         tagList.setAttribute("aria-label", "Project technologies");
@@ -74,7 +86,7 @@ function renderProjects(projectList) {
             tagList.appendChild(tagElement);
         });
 
-        article.append(image, title, description, tagList);
+        article.append(image, title, description, goal, result, tagList);
         projectGallery.appendChild(article);
     });
 }
